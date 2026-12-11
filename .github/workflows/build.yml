@@ -105,6 +105,8 @@ jobs:
               );
               await plugin.zonedSchedule(
                 i, isSayyid ? 'سيد الاستغفار 🤍' : 'استغفار 🤍', body, t, details,
+                uiLocalNotificationDateInterpretation:
+                    UILocalNotificationDateInterpretation.absoluteTime,
                 androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
                 matchDateTimeComponents: DateTimeComponents.time,
               );
